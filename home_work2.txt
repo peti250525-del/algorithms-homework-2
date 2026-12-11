@@ -1,0 +1,5 @@
+Initial: 0 0b0
+After granting READ & WRITE: 3 0b11
+can_execute: False
+After removing WRITE: 1 0b1
+After toggling READ: 0 0b0
